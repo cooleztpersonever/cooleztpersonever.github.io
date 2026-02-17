@@ -1,0 +1,307 @@
+.ad-popup {
+    position: fixed;
+    width: 200px;
+    height: auto;
+
+    animation-duration: 3s;
+    animation-name: movearound;
+    animation-timing-function: linear;
+    animation-delay: 0s;
+    animation-iteration-count: infinite;
+}
+
+p, h1, h5 {
+    font-family: "Special Elite";
+}
+
+#mh1 {
+    color:#121212;
+
+}
+#mh5{
+    color: #161616;
+}
+#mp {
+    color: #f7f7d7;
+    text-shadow: -1px -1px #181818;
+}
+
+@keyframes movearound {
+    0% {
+        position: absolute;
+        top: 10px;
+        left: 5px;
+    }
+    25% {
+        position: absolute;
+        top: 15px;
+        left: 10px;
+    }
+    50% {
+        position: absolute;
+        top: 30px;
+        left: 45px;
+    }
+    55% {
+        opacity: 30%;
+    }
+    60% {
+        opacity: 0%;
+    }
+    75% {
+        position: absolute;
+        right: 50px;
+        bottom: 40px;
+    }
+    100% {
+        position: absolute;
+        right: 100px;
+        bottom: 7px;
+    }
+}
+
+#warning {
+    color:hsl(0, 81%, 33%);
+    font-size: 15px;
+    text-align: center;
+}
+
+#question {
+    font-size: 20px;
+    text-align: center;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    position: relative;
+}
+
+.yes-button, .no-button {
+    width: 120px;
+    height: auto;
+    display: inline-block;
+}
+
+.box1 {
+    display: none;
+    justify-content: center;
+}
+
+.rescontainer {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    position: relative;
+}
+
+#res1 {
+    background-color: hsl(208, 72%, 77%);
+    width: auto;
+    height: auto;
+    font-size: 30px;
+
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+#web {
+    font-size: 40px;
+    text-align: center;
+}
+
+.home {
+    background-color: hsl(60, 92%, 74%);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    gap: 1px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    padding: 20px 20px 0 20px;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%); /* THIS is what centers it! */
+    
+    /* Optional: Add a max-width for mobile */
+    height: auto;
+    min-height: 200px;
+    max-height: 80vh;
+    width: 70%;
+    max-width: 400px;
+    margin: 0px;
+
+    word-wrap: break-word; /* Breaks long words */
+    overflow-wrap: break-word; /* Modern version */
+    hyphens: auto; /* Adds hyphens when breaking */
+
+    border: 5px groove rgb(12, 12, 12);
+}
+
+.home p {
+    font-size: 20px;
+    text-align: center;
+}
+
+.enter-button {
+    display: block;
+    width: 130px
+}
+
+#res2 {
+    background-color: #3a5bde;
+    width: auto;
+    height: auto;
+    font-size: 20px;
+    border-radius: 5.5px;
+    border: groove rgb(12, 12, 12);
+
+    display: none;
+}
+
+.buttons2 {
+    display: none;
+    justify-content: center;
+
+    width: auto;
+    height: auto;
+    gap: 1px;
+}
+
+.react, .jar, .robber, .sky, .msg, .return {
+    display: none;
+    width: auto;
+    height: auto;
+    padding-bottom: 10%;
+}
+
+#gtxt {
+    display: none;
+    font-size: 10px;
+}
+
+.sky {
+    background-color: hsl(29, 74%, 23%);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    gap: 1px;
+    padding: 20px 20px 0 20px;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%); /* THIS is what centers it! */
+    
+    /* Optional: Add a max-width for mobile */
+    height: auto;
+    min-height: 550px;
+    max-height: 80vh;
+    width: 80%;
+    max-width: 280px;
+    margin: 0px;
+
+    border: 5px groove rgb(222, 168, 136);
+}
+
+.msg {
+    background-color: hsl(29, 74%, 23%);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    gap: 1px;
+    padding: 20px 20px 0 20px;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%); /* THIS is what centers it! */
+    
+    /* Optional: Add a max-width for mobile */
+    height: auto;
+    min-height: 300px;
+    max-height: 80vh;
+    width: 80%;
+    max-width: 280px;
+    margin: 0px;
+
+    border: 5px groove rgb(222, 168, 136);
+}
+
+.wrapper1 {
+    display: flex;
+    align-items: center;
+    position:fixed;
+    top: 13%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.wrapper2 {
+    display: flex;
+    align-items: center;
+    position:fixed;
+    top: 37%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.wrapper3 {
+    display: flex;
+    align-items: center;
+    position:fixed;
+    top: 61%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.wrapper4 {
+    display: flex;
+    align-items: center;
+    position:fixed;
+    top: 85%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+
+.star1, .star2, .star3, .star4, .star5, .star6, .star7, .star8 {
+    height: 140px;
+    animation-name: spin;
+    animation-duration: 10s;
+    animation-timing-function: linear;
+    animation-delay: 0s;
+    animation-iteration-count: infinite;
+}
+
+
+@keyframes spin {
+    0%{
+
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+
+.guide {
+    display: none;
+    margin-top: 10.5;
+}
+
+#guidetxt {
+    text-align: center;
+    font-size: 15px;
+    color:#ff9544;
+}
+
+#back {
+    position: fixed;
+    top: 17%;
+    left: -1%;
+    height: 90px;
+    transform: rotate(20deg);
+}
